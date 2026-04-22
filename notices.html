@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notice Board | Budding Leaders Announcements</title>
+    <meta name="description" content="Stay updated with the latest news, events, and important announcements from the administration of Budding Leaders.">
+    <!-- Google Fonts: Playfair Display & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Nav -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="assets/logo.png" alt="Budding Leaders Logo">
+                <span class="logo-text">BUDDING LEADERS</span>
+            </div>
+            <nav>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="academics.html">Academics</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="notices.html">Notices</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-toggle" id="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <div class="page-header">
+            <div class="container">
+                <h1>School Notice Board</h1>
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a> / Notices
+                </div>
+            </div>
+        </div>
+
+        <!-- Notices Board List -->
+        <section class="notices-main reveal reveal-up">
+            <div class="container">
+                <div class="section-header centre reveal reveal-up" style="text-align: center; margin-left: auto; margin-right: auto;">
+                    <span class="section-tag">Announcements</span>
+                    <h2>Latest Updates & Events</h2>
+                    <p>Important dates, school activities, and administrative news at your fingertips.</p>
+                </div>
+
+                <div class="notice-list reveal reveal-up">
+                    <!-- Current Notices -->
+                    <div class="notice-item reveal reveal-up">
+                        <div class="notice-date">
+                            <span class="day">15</span>
+                            <span class="month">Apr</span>
+                        </div>
+                        <div class="notice-content">
+                            <span style="font-size: 0.75rem; color: var(--primary-color); font-weight: 700; text-transform: uppercase;">Sports</span>
+                            <h4>Annual Sports Meet 2026 - Registrations Open</h4>
+                            <p>Students from all grades are invited to register for various athletic events starting next Monday. Registration forms are available in the sports department.</p>
+                        </div>
+                    </div>
+
+                    <div class="notice-item reveal reveal-up">
+                        <div class="notice-date">
+                            <span class="day">22</span>
+                            <span class="month">Apr</span>
+                        </div>
+                        <div class="notice-content">
+                            <span style="font-size: 0.75rem; color: var(--primary-color); font-weight: 700; text-transform: uppercase;">Academics</span>
+                            <h4>Parent-Teacher Conference Schedule</h4>
+                            <p>Individual meeting slots for the upcoming progress discussion have been sent to registered parent emails. Please confirm your arrival time by Wednesday.</p>
+                        </div>
+                    </div>
+
+                    <div class="notice-item reveal reveal-up">
+                        <div class="notice-date">
+                            <span class="day">01</span>
+                            <span class="month">May</span>
+                        </div>
+                        <div class="notice-content">
+                            <span style="font-size: 0.75rem; color: var(--primary-color); font-weight: 700; text-transform: uppercase;">Admissions</span>
+                            <h4>Admissions for Academic Year 2026-27</h4>
+                            <p>Formal application window is now open. Seats are limited for Grades 1-8. Visit the administrative block for the prospectus and admission kit.</p>
+                        </div>
+                    </div>
+
+                    <div class="notice-item reveal reveal-up">
+                        <div class="notice-date">
+                            <span class="day">10</span>
+                            <span class="month">May</span>
+                        </div>
+                        <div class="notice-content">
+                            <span style="font-size: 0.75rem; color: var(--primary-color); font-weight: 700; text-transform: uppercase;">Holidays</span>
+                            <h4>Summer Vacation Announcement</h4>
+                            <p>The school will remain closed for summer break from June 1st to July 15th. Regular classes will resume on July 16th, 2026.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Archived / Older Notices -->
+                <div class="reveal reveal-up" style="margin-top: 4rem; padding: 2rem; background: var(--bg-light); border-radius: var(--radius-md); text-align: center;">
+                    <p style="font-style: italic; color: var(--text-muted);">Looking for older announcements? Please visit the School Archive in the admin office.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter CTA -->
+        <section class="cta reveal reveal-up" style="background: var(--primary-color); color: white; text-align: center; padding: 5rem 0;">
+            <div class="container">
+                <h2 style="color: white;">Subscribe to Our Newsletter</h2>
+                <p>Receive weekly updates and school newsletters directly in your inbox.</p>
+                <form class="contact-form" style="max-width: 500px; margin: 3rem auto 0; background: none; padding: 0;">
+                    <div style="display: flex; gap: 1rem;">
+                        <input type="email" placeholder="Enter your email address" style="flex: 1; padding: 1rem; border-radius: var(--radius-sm); border: none;">
+                        <button type="submit" class="btn btn-primary" style="padding: 1rem 2rem;">Subscribe</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" style="background: white; border-top: 1px solid var(--border-color); padding: 8rem 0 4rem;">
+        <div class="container">
+            <div class="footer-main" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 4rem; margin-bottom: 6rem;">
+                <div class="footer-col">
+                    <h3 style="font-size: 1.5rem; margin-bottom: 1.5rem;">BUDDING LEADERS</h3>
+                    <p style="color: var(--text-muted);">Empowering young minds with a blend of creative freedom and academic excellence. Established 1995.</p>
+                </div>
+                <div class="footer-col">
+                    <h4 style="font-family: 'Inter', sans-serif; text-transform: uppercase; font-size: 0.9rem; letter-spacing: 2px; margin-bottom: 2rem;">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html" style="color: var(--text-muted);">Home</a></li>
+                        <li><a href="about.html" style="color: var(--text-muted);">About Us</a></li>
+                        <li><a href="academics.html" style="color: var(--text-muted);">Academics</a></li>
+                        <li><a href="notices.html" style="color: var(--text-muted);">Notices</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 style="font-family: 'Inter', sans-serif; text-transform: uppercase; font-size: 0.9rem; letter-spacing: 2px; margin-bottom: 2rem;">Contact info</h4>
+                    <p style="color: var(--text-muted); margin-bottom: 1rem;">KP Rd, Laizbal, Anantnag, <br>Jammu and Kashmir 192101</p>
+                    <p style="color: var(--text-muted); margin-bottom: 1.5rem;">+91 1932 222123</p>
+                    <div style="display: flex; gap: 1.2rem;">
+                        <a href="#" style="color: var(--primary-color); font-size: 1rem;"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" style="color: var(--primary-color); font-size: 1rem;"><i class="fab fa-instagram"></i></a>
+                        <a href="#" style="color: var(--primary-color); font-size: 1rem;"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 style="font-family: 'Inter', sans-serif; text-transform: uppercase; font-size: 0.9rem; letter-spacing: 2px; margin-bottom: 2rem;">Directions</h4>
+                    <div style="width: 100%; height: 150px; border-radius: 4px; overflow: hidden;">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13264.498424905182!2d75.14811550000001!3d33.7228392!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38e18badf9f4bd51%3A0xe54d39f72787e974!2sBudding%20Leaders!5e0!3m2!1sen!2sin!4v1712411545678!5m2!1sen!2sin" 
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom" style="text-align: center; border-top: 1px solid var(--border-color); padding-top: 4rem; color: var(--text-muted); font-size: 0.9rem;">
+                <p>&copy; 2026 Budding Leaders. All rights reserved. | Designed with Excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
